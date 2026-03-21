@@ -1,268 +1,135 @@
-📚 README.md - Semanas 1 y 2
-# 🎵 Proyecto Bootcamp JavaScript - Semanas 1 y 2
+📚 DOCUMENTACIÓN PARA REPOSITORIO SEMANAS 3 Y 4
+
+# 🎵 Proyecto Semanas 3 y 4 - StudioFlow
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2023-yellow)
 ![Node.js](https://img.shields.io/badge/Node.js-18.x-green)
 ![Status](https://img.shields.io/badge/status-Completado-success)
-![License](https://img.shields.io/badge/license-MIT-blue)
 
-## 📋 Descripción General
+## 📋 Descripción
 
-Este repositorio contiene los proyectos correspondientes a las **Semanas 1 y 2** del Bootcamp JavaScript ES2023. Ambos proyectos están adaptados al dominio #10: **Sistema de gestión de estudios de grabación**.
+Proyectos correspondientes a las **Semanas 3 y 4** del Bootcamp JavaScript ES2023, adaptados al dominio **#10 - Sistema de gestión de estudios de grabación**.
 
 **Autor:** Sergio Alejandro Cárdenas Rozo  
-**Dominio:** #10 - Sistema de gestión de estudios de grabación  
+**Dominio:** Sistema de gestión de estudios de grabación  
 **Bootcamp:** JavaScript ES2023 - SENA
 
 ---
 
 ## 📁 Estructura del Proyecto
-📦 bootcamp-semanas-1-2
-├── 📁 starter/
-│ ├── 📄 index-1.js # Semana 1 - Ficha de presentación
-│ └── 📄 index-2.js # Semana 2 - Ficha de datos
+📦 proyecto-semanas-3-4/
+├── 📄 calculadora-estudio.js # Semana 3 - Calculadora
+├── 📄 mensajes-estudio.js # Semana 4 - Generador de mensajes
 └── 📄 README.md # Documentación
+
 
 ---
 
-# 🗓️ SEMANA 1: ¿Qué es programar? Mi primer JavaScript
+# 🧮 SEMANA 3: Calculadora de Estudio
 
-## 🎯 Objetivos de Aprendizaje
+## 🎯 Objetivos
 
-- ✅ Comprender qué es la programación
-- ✅ Escribir el primer script en JavaScript
-- ✅ Usar `console.log()` para mostrar información
-- ✅ Trabajar con strings, numbers y booleans
-- ✅ Realizar operaciones aritméticas básicas
+- ✅ Usar operadores aritméticos (+, -, *, /, %, **)
+- ✅ Aplicar asignación compuesta (+=, -=, *=, /=)
+- ✅ Realizar comparaciones estrictas (===, >, <, >=, <=)
+- ✅ Combinar condiciones con operadores lógicos (&&, ||, !)
 
-## 📝 Descripción
+## 📝 Funcionalidades
 
-Creación de una ficha de presentación en consola que muestra información básica sobre un estudio de grabación, incluyendo nombre, código, categoría, estado, valores numéricos y booleanos.
+| Operación | Descripción | Ejemplo |
+|-----------|-------------|---------|
+| **Cálculo de reserva** | Multiplica tarifa por horas | `80,000 × 5 = 400,000` |
+| **Disponibilidad** | Resta capacidad actual de máxima | `12 - 8 = 4 asientos` |
+| **Ingresos diarios** | Suma de reservas del día | `3 reservas × 4 horas = 960,000` |
+| **Descuentos** | Aplica porcentaje de descuento | `10% de descuento` |
+| **Acumulador mensual** | Suma ingresos por semana | `+=` |
+| **Validaciones** | Compara estado del estudio | `===, >, <` |
+| **Condiciones lógicas** | Combina estados del estudio | `&&, ||` |
 
-## 💻 Código Principal
-
-```javascript
-// script.js - Semana 1
-
-console.log('=========================================');
-console.log('    STUDIOFLOW - FICHA #STD-001');
-console.log('=========================================');
-console.log('');
-
-console.log('INFORMACIÓN GENERAL');
-console.log('--------------------');
-console.log('Nombre:          Estudio A - Sala Principal');
-console.log('Código:          STD-A-001');
-console.log('Categoría:       Estudio de Grabación Profesional');
-console.log('Estado:          Disponible para reservas');
-console.log('');
-
-console.log('DETALLES');
-console.log('--------------------');
-console.log('Valor principal:    80');
-console.log('Valor calculado:    ', 80 * 4);
-console.log('Estado booleano 1:  true');
-console.log('Estado booleano 2:  false');
-console.log('');
-
-console.log('RESUMEN DEL DOMINIO');
-console.log('--------------------');
-console.log('Dominio:          Sistema de gestión de estudios de grabación');
-console.log('Entidad:          estudio de grabación');
-console.log('Total registros:  12');
-console.log('');
-
-console.log('=========================================');
-console.log('  🎵 ¡Gestiona tu música con StudioFlow!');
-console.log('=========================================');
-
-🚀 Ejecución
-
-node starter/index-1.js
 
 📊 Salida Esperada
 
-=========================================
-    STUDIOFLOW - FICHA #STD-001
-=========================================
+=== Operaciones básicas ===
+Costo de reserva (5 horas): 400,000 COP
+Asientos disponibles: 4
+Ingresos estimados del día: 960,000 COP
+Costo con descuento del 10%: 360,000 COP
 
-INFORMACIÓN GENERAL
---------------------
-Nombre:          Estudio A - Sala Principal
-Código:          STD-A-001
-Categoría:       Estudio de Grabación Profesional
-Estado:          Disponible para reservas
+=== Asignación compuesta ===
+Semana 1 acumulado: 960,000 COP
+Semana 2 acumulado: 2,240,000 COP
+Semana 3 acumulado: 3,840,000 COP
+Semana 4 acumulado: 4,800,000 COP
+Con bono del 15%: 5,520,000 COP
 
-DETALLES
---------------------
-Valor principal:    80
-Valor calculado:    320
-Estado booleano 1:  true
-Estado booleano 2:  false
+=== Validaciones con === ===
+¿Estudio a máxima capacidad? false
+¿Hay disponibilidad? true
+¿Califica para descuento? true
 
-RESUMEN DEL DOMINIO
---------------------
-Dominio:          Sistema de gestión de estudios de grabación
-Entidad:          estudio de grabación
-Total registros:  12
+=== Condiciones lógicas ===
+¿Califica para beneficio extra? true
+¿Se puede reservar hoy? true
 
-=========================================
-  🎵 ¡Gestiona tu música con StudioFlow!
-=========================================
+=== Resumen del Estudio ===
+Tarifa por hora:     80,000 COP
+Capacidad máxima:    12 personas
+Ingresos mensuales:  5,520,000 COP
+Estado actual:       Disponible
 
-🗓️ SEMANA 2: Variables, Tipos y Conversiones
-🎯 Objetivos de Aprendizaje
-✅ Declarar variables con const
+📨 SEMANA 4: Generador de Mensajes
+🎯 Objetivos
+✅ Limpiar strings con trim()
 
-✅ Utilizar diferentes tipos de datos
+✅ Transformar strings con toUpperCase(), toLowerCase()
 
-✅ Mostrar información con template literals
+✅ Extraer partes con slice()
 
-✅ Verificar tipos con typeof
+✅ Buscar contenido con startsWith(), endsWith(), includes()
 
-✅ Realizar conversiones explícitas
+✅ Construir mensajes con template literals
 
-✅ Trabajar con valores null
 
-✅ Aplicar operador ternario
 
-📝 Descripción
-Creación de una ficha de datos en consola que utiliza variables, tipos de datos (string, number, boolean, null), conversiones explícitas y verificación de tipos para representar información de un estudio de grabación.
+📝 Funcionalidades
 
-💻 Código Principal
-// script-semana-2.js
+Método	            Descripción	                     Ejemplo
+trim() Elimina espacios al inicio y final	" estudio " → "estudio"
+toUpperCase()	Convierte a mayúsculas	"estudio" → "ESTUDIO"
+toLowerCase()	Convierte a minúsculas	"ESTUDIO" → "estudio"
+slice()	Extrae parte del código	"STD-PRO-001" → "STD-PRO"
+startsWith()	Verifica inicio del código	true si empieza con prefijo
+endsWith()	Verifica final del código	true si termina con "001"
+includes()	Busca palabra en descripción	true si contiene "profesional"
+Template literal	Construye ficha con ${}	Mensaje multilínea
 
-// ============================================
-// SECCIÓN 1: DATOS PRINCIPALES
-// ============================================
-
-const DOMAIN_NAME = "Sistema de Gestión de Estudios de Grabación";
-const itemName = "Studio A - Sala Principal";
-const itemCategory = "Estudio de Grabación Profesional";
-const itemQuantity = 80; // $80 USD por hora
-const isItemAvailable = true;
-const assignedSoundEngineer = null;
-
-// ============================================
-// SECCIÓN 2: MOSTRAR FICHA DE DATOS
-// ============================================
-console.log("===========================");
-console.log(`FICHA DE DATOS: ${DOMAIN_NAME}`);
-console.log("===========================");
-console.log("");
-
-console.log(`Nombre:          ${itemName}`);
-console.log(`Categoría:       ${itemCategory}`);
-console.log(`Tarifa por hora: $${itemQuantity} USD`);
-console.log(`Disponible:      ${isItemAvailable ? "Sí" : "No"}`);
-console.log("");
-
-// ============================================
-// SECCIÓN 3: VERIFICACIÓN DE TIPOS
-// ============================================
-console.log("--- Tipos de datos ---");
-console.log("typeof itemName:          ", typeof itemName);
-console.log("typeof itemCategory:      ", typeof itemCategory);
-console.log("typeof itemQuantity:      ", typeof itemQuantity);
-console.log("typeof isItemAvailable:   ", typeof isItemAvailable);
-console.log("");
-
-// ============================================
-// SECCIÓN 4: CONVERSIONES EXPLÍCITAS
-// ============================================
-console.log("--- Conversiones ---");
-
-const priceAsText = String(itemQuantity);
-console.log("Tarifa como texto:     $" + priceAsText + " USD");
-console.log("typeof (convertido):   ", typeof priceAsText);
-
-const hoursText = "4";
-const hoursNumber = Number(hoursText);
-const totalPrice = itemQuantity * hoursNumber;
-console.log(`Costo por 4 horas:     $${totalPrice} USD`);
-console.log("typeof hoursNumber:    ", typeof hoursNumber);
-console.log("");
-
-// ============================================
-// SECCIÓN 5: VALOR NULL
-// ============================================
-console.log("--- Valor nulo ---");
-console.log("Ingeniero asignado:    ", assignedSoundEngineer);
-console.log("typeof null:           ", typeof assignedSoundEngineer);
-console.log("¿Es null?:             ", assignedSoundEngineer === null);
-console.log("");
-
-// ============================================
-// CIERRE
-// ============================================
-console.log("===========================");
-console.log("FIN DE FICHA - STUDIOFLOW");
-console.log("===========================");
-
-🚀 Ejecución
-
-node starter/index-2.js
 
 📊 Salida Esperada
-===========================
-FICHA DE DATOS: Sistema de Gestión de Estudios de Grabación
-===========================
 
-Nombre:          Studio A - Sala Principal
-Categoría:       Estudio de Grabación Profesional
-Tarifa por hora: $80 USD
-Disponible:      Sí
+==================================================
+  🎵 STUDIOFLOW - GESTIÓN DE ESTUDIOS DE GRABACIÓN — FICHA DEL ESTUDIO
+==================================================
+Nombre:      ESTUDIO PROFESIONAL A
+Categoría:   Estudio de Grabación
+Código:      STD-PRO-001
+Prefijo:     STD-PRO
+Tarifa:      $80,000 COP/hora
+Estado:      ✅ Disponible
 
---- Tipos de datos ---
-typeof itemName:           string
-typeof itemCategory:       string
-typeof itemQuantity:       number
-typeof isItemAvailable:    boolean
+--------------------------------------------------
+Descripción:
+Estudio equipado con consola analógica SSL, micrófonos Neumann y monitores Adam Audio. Ideal para grabaciones profesionales.
+==================================================
 
---- Conversiones ---
-Tarifa como texto:     $80 USD
-typeof (convertido):    string
-Costo por 4 horas:     $320 USD
-typeof hoursNumber:     number
+--- Validaciones ---
+¿Código empieza con 'STD-PRO'?: ✅ Sí
+¿Descripción contiene 'profesional'?: ✅ Sí
+¿Código termina con '001'?: ✅ Sí
 
---- Valor nulo ---
-Ingeniero asignado:     null
-typeof null:            object
-¿Es null?:              true
+--- Notificación ---
+🎙️ Nuevo estudio disponible: estudio profesional A (STD-PRO-001) - Tarifa: $80,000 COP/hora
 
-===========================
-FIN DE FICHA - STUDIOFLOW
-===========================
-
-🛠️ Tecnologías Utilizadas
+🛠️ Tecnologías
 Tecnología	Versión	Propósito
 JavaScript	ES2023	Lógica de programación
 Node.js	18.x	Entorno de ejecución
-Git	2.x	Control de versiones
-📚 Conceptos Aprendidos
-Semana 1
-console.log() - Mostrar información en consola
-
-Strings - Texto entre comillas
-
-Numbers - Valores numéricos enteros y decimales
-
-Booleans - true / false
-
-Operaciones aritméticas - Suma, resta, multiplicación, división
-
-Semana 2
-Variables con const - Valores que no cambian
-
-Template literals - Strings con ${} para insertar variables
-
-typeof - Verificar tipo de dato
-
-Conversiones explícitas - String() y Number()
-
-null - Valor intencionalmente vacío
-
-Operador ternario - condición ? valorTrue : valorFalse
-
-Bug histórico - typeof null === "object"
-
