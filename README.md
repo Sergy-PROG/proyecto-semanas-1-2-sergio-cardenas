@@ -1,135 +1,95 @@
-📚 DOCUMENTACIÓN PARA REPOSITORIO SEMANAS 3 Y 4
-
-# 🎵 Proyecto Semanas 3 y 4 - StudioFlow
+# 🎵 StudioFlow - Sistema de Gestión de Estudios de Grabación
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES2023-yellow)
 ![Node.js](https://img.shields.io/badge/Node.js-18.x-green)
 ![Status](https://img.shields.io/badge/status-Completado-success)
 
-## 📋 Descripción
-
-Proyectos correspondientes a las **Semanas 3 y 4** del Bootcamp JavaScript ES2023, adaptados al dominio **#10 - Sistema de gestión de estudios de grabación**.
-
 **Autor:** Sergio Alejandro Cárdenas Rozo  
-**Dominio:** Sistema de gestión de estudios de grabación  
+**Dominio:** #10 - Sistema de gestión de estudios de grabación  
 **Bootcamp:** JavaScript ES2023 - SENA
 
 ---
 
-## 📁 Estructura del Proyecto
-📦 proyecto-semanas-3-4/
-├── 📄 calculadora-estudio.js # Semana 3 - Calculadora
-├── 📄 mensajes-estudio.js # Semana 4 - Generador de mensajes
-└── 📄 README.md # Documentación
+## 📋 Descripción
 
+Este repositorio contiene 8 proyectos desarrollados durante el bootcamp, todos adaptados al dominio **Sistema de gestión de estudios de grabación**. Cada semana se implementó un concepto diferente de JavaScript.
 
 ---
 
-# 🧮 SEMANA 3: Calculadora de Estudio
+## 📁 Estructura del Proyecto
+📁 proyecto-3-sergio-cardenas/
+├── 📁 starter/
+│ ├── 📄 script.js # Semana 1
+│ ├── 📄 script-semana-2.js # Semana 2
+│ ├── 📄 calculadora-estudio.js # Semana 3
+│ ├── 📄 mensajes-estudio.js # Semana 4
+│ ├── 📄 clasificador-estudio.js # Semana 5
+│ ├── 📄 reporte-estudio.js # Semana 6
+│ ├── 📄 funciones-estudio.js # Semana 7
+│ └── 📄 inventario-estudio.js # Semana 8
+├── 📄 index.html
+├── 📄 styles.css
+└── 📄 README.md
 
-## 🎯 Objetivos
+---
 
-- ✅ Usar operadores aritméticos (+, -, *, /, %, **)
-- ✅ Aplicar asignación compuesta (+=, -=, *=, /=)
-- ✅ Realizar comparaciones estrictas (===, >, <, >=, <=)
-- ✅ Combinar condiciones con operadores lógicos (&&, ||, !)
+## 🗓️ Proyectos por Semana
 
-## 📝 Funcionalidades
+### **Semana 1: Ficha de Presentación**
+**Archivo:** `script.js`
 
-| Operación | Descripción | Ejemplo |
-|-----------|-------------|---------|
-| **Cálculo de reserva** | Multiplica tarifa por horas | `80,000 × 5 = 400,000` |
-| **Disponibilidad** | Resta capacidad actual de máxima | `12 - 8 = 4 asientos` |
-| **Ingresos diarios** | Suma de reservas del día | `3 reservas × 4 horas = 960,000` |
-| **Descuentos** | Aplica porcentaje de descuento | `10% de descuento` |
-| **Acumulador mensual** | Suma ingresos por semana | `+=` |
-| **Validaciones** | Compara estado del estudio | `===, >, <` |
-| **Condiciones lógicas** | Combina estados del estudio | `&&, ||` |
+Muestra en consola la información básica de un estudio de grabación: nombre, código, categoría, estado, tarifa y resumen del dominio.
 
+**Conceptos:** `console.log`, strings, numbers, booleans
+```bash
 
-📊 Salida Esperada
+Semana 2: Ficha de Datos
+Archivo: starter/index-2.js
 
-=== Operaciones básicas ===
-Costo de reserva (5 horas): 400,000 COP
-Asientos disponibles: 4
-Ingresos estimados del día: 960,000 COP
-Costo con descuento del 10%: 360,000 COP
+Usa variables (const) con diferentes tipos de datos (string, number, boolean, null). Incluye conversiones explícitas con String() y Number(), y verificación de tipos con typeof.
 
-=== Asignación compuesta ===
-Semana 1 acumulado: 960,000 COP
-Semana 2 acumulado: 2,240,000 COP
-Semana 3 acumulado: 3,840,000 COP
-Semana 4 acumulado: 4,800,000 COP
-Con bono del 15%: 5,520,000 COP
+Conceptos: const, typeof, conversiones, null
 
-=== Validaciones con === ===
-¿Estudio a máxima capacidad? false
-¿Hay disponibilidad? true
-¿Califica para descuento? true
+node starter/script-semana-2.js
 
-=== Condiciones lógicas ===
-¿Califica para beneficio extra? true
-¿Se puede reservar hoy? true
+Semana 3: Calculadora de Dominio
+Archivo: starter/index-3.js
 
-=== Resumen del Estudio ===
-Tarifa por hora:     80,000 COP
-Capacidad máxima:    12 personas
-Ingresos mensuales:  5,520,000 COP
-Estado actual:       Disponible
+Calcula operaciones del estudio: costo de reserva, disponibilidad de asientos, ingresos diarios, descuentos y ganancias mensuales. Usa operadores aritméticos (+, -, *, /) y asignación compuesta (+=, *=).
 
-📨 SEMANA 4: Generador de Mensajes
-🎯 Objetivos
-✅ Limpiar strings con trim()
+Conceptos: operadores aritméticos, asignación compuesta
 
-✅ Transformar strings con toUpperCase(), toLowerCase()
+Semana 4: Generador de Mensajes
+Archivo: starter/index-4.js
 
-✅ Extraer partes con slice()
+Genera fichas de estudios usando métodos de string: trim(), toUpperCase(), slice(), startsWith(), endsWith(), includes(). Construye mensajes con template literals.
 
-✅ Buscar contenido con startsWith(), endsWith(), includes()
+Conceptos: métodos de string, template literals
 
-✅ Construir mensajes con template literals
+Semana 5: Clasificador
+Archivo: starter/index-5.js
 
+Clasifica estudios según su tarifa usando if/else, asigna estado con ternario, categoriza con switch, y usa operadores ?? y ?. para valores opcionales.
 
+Conceptos: if/else, ternario, switch, ??, ?.
 
-📝 Funcionalidades
+Semana 6: Reporte con Bucles
+Archivo: starter/index-6.js
 
-Método	            Descripción	                     Ejemplo
-trim() Elimina espacios al inicio y final	" estudio " → "estudio"
-toUpperCase()	Convierte a mayúsculas	"estudio" → "ESTUDIO"
-toLowerCase()	Convierte a minúsculas	"ESTUDIO" → "estudio"
-slice()	Extrae parte del código	"STD-PRO-001" → "STD-PRO"
-startsWith()	Verifica inicio del código	true si empieza con prefijo
-endsWith()	Verifica final del código	true si termina con "001"
-includes()	Busca palabra en descripción	true si contiene "profesional"
-Template literal	Construye ficha con ${}	Mensaje multilínea
+Genera reportes del catálogo de estudios usando bucles: for...of para listar, for clásico para reporte detallado, contadores por categoría, totales y promedio, y encuentra máximo y mínimo.
 
+Conceptos: for...of, for clásico, contadores, acumuladores
 
-📊 Salida Esperada
+Semana 7: Librería de Funciones
+Archivo: starter/index-7.js
 
-==================================================
-  🎵 STUDIOFLOW - GESTIÓN DE ESTUDIOS DE GRABACIÓN — FICHA DEL ESTUDIO
-==================================================
-Nombre:      ESTUDIO PROFESIONAL A
-Categoría:   Estudio de Grabación
-Código:      STD-PRO-001
-Prefijo:     STD-PRO
-Tarifa:      $80,000 COP/hora
-Estado:      ✅ Disponible
+Crea funciones reutilizables: formato de estudios, cálculo con IVA y descuentos, validación de disponibilidad, y formato de precios con parámetros por defecto.
 
---------------------------------------------------
-Descripción:
-Estudio equipado con consola analógica SSL, micrófonos Neumann y monitores Adam Audio. Ideal para grabaciones profesionales.
-==================================================
+Conceptos: funciones arrow, funciones puras, parámetros por defecto
 
---- Validaciones ---
-¿Código empieza con 'STD-PRO'?: ✅ Sí
-¿Descripción contiene 'profesional'?: ✅ Sí
-¿Código termina con '001'?: ✅ Sí
+Semana 8: Gestión de Inventario
+Archivo: starter/index-8.js
 
---- Notificación ---
-🎙️ Nuevo estudio disponible: estudio profesional A (STD-PRO-001) - Tarifa: $80,000 COP/hora
+Gestiona el inventario de estudios con funciones CRUD: agregar, eliminar, buscar, filtrar disponibles. Usa métodos de array: push, pop, unshift, splice, filter, find, map, forEach y spread operator.
 
-🛠️ Tecnologías
-Tecnología	Versión	Propósito
-JavaScript	ES2023	Lógica de programación
-Node.js	18.x	Entorno de ejecución
+Conceptos: push, pop, unshift, splice, filter, find, map, spread
